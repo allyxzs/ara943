@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Compilar release e conferir o painel byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara943
+          ./bin/ara943 demo
+          ./bin/ara943 analisar exemplo/tentativas.txt
+          ./bin/ara943 classificar autoridade-falsa,urgencia,segredo --intensidade 5
+          ./bin/ara943 camadas
+          ./bin/ara943 registro
+          ./bin/ara943 grafico /tmp/grafico-943.svg
+          diff assets/grafico.svg /tmp/grafico-943.svg
