@@ -1,0 +1,18 @@
+[package]
+name = "ara943"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 943 Jailbreak Lab — laboratório defensivo e rotulado: classificador de brinquedo por sinais abstratos, camadas de defesa simuladas e registro de tentativas fictícias bloqueadas, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara943"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara943"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
