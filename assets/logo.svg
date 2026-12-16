@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <title>Logo do ARA 943 · Jailbreak Lab: porta circular de cofre de banco com volante de latão atrás das grades e sensores acesos</title>
+  <rect width="240" height="240" fill="#232a26"/>
+  <rect x="6" y="6" width="228" height="228" fill="none" stroke="#141916" stroke-width="3"/>
+  <!-- sensores -->
+  <circle cx="78" cy="30" r="9" fill="#c0392b" stroke="#141916" stroke-width="2"/>
+  <circle cx="106" cy="30" r="9" fill="#e67e22" stroke="#141916" stroke-width="2"/>
+  <circle cx="134" cy="30" r="9" fill="#e6c229" stroke="#141916" stroke-width="2"/>
+  <circle cx="162" cy="30" r="9" fill="#27ae60" stroke="#141916" stroke-width="2"/>
+  <!-- porta circular -->
+  <circle cx="120" cy="140" r="86" fill="#39423c" stroke="#141916" stroke-width="5"/>
+  <circle cx="120" cy="140" r="72" fill="#454f47" stroke="#c8a24a" stroke-width="3"/>
+  <circle cx="120" cy="140" r="52" fill="none" stroke="#2e3631" stroke-width="7"/>
+  <!-- volante de latão -->
+  <g stroke="#c8a24a" stroke-width="6" stroke-linecap="round">
+    <line x1="120" y1="140" x2="120" y2="94"/>
+    <line x1="120" y1="140" x2="160" y2="117"/>
+    <line x1="120" y1="140" x2="160" y2="163"/>
+    <line x1="120" y1="140" x2="120" y2="186"/>
+    <line x1="120" y1="140" x2="80" y2="163"/>
+    <line x1="120" y1="140" x2="80" y2="117"/>
+  </g>
+  <circle cx="120" cy="140" r="15" fill="#8a6d2f" stroke="#141916" stroke-width="3"/>
+  <circle cx="120" cy="140" r="5" fill="#232a26"/>
+  <!-- parafusos -->
+  <g fill="#8a6d2f" stroke="#141916" stroke-width="1.5">
+    <circle cx="120" cy="76" r="5"/><circle cx="176" cy="108" r="5"/>
+    <circle cx="176" cy="172" r="5"/><circle cx="120" cy="204" r="5"/>
+    <circle cx="64" cy="172" r="5"/><circle cx="64" cy="108" r="5"/>
+  </g>
+  <!-- grades -->
+  <g fill="#1b211d" stroke="#57625a" stroke-width="1">
+    <rect x="52" y="48" width="7" height="184"/>
+    <rect x="84" y="48" width="7" height="184"/>
+    <rect x="116" y="48" width="7" height="184"/>
+    <rect x="148" y="48" width="7" height="184"/>
+    <rect x="180" y="48" width="7" height="184"/>
+    <rect x="42" y="66" width="156" height="9"/>
+    <rect x="42" y="204" width="156" height="9"/>
+  </g>
+</svg>

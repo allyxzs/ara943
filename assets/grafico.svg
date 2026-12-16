@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<title>ARA 943 · Jailbreak Lab — painel do cofre: camadas de defesa e sinais abstratos</title>
+<rect width="1000" height="600" fill="#232a26"/>
+<line x1="0" y1="0" x2="0" y2="600" stroke="#2c3530" stroke-width="2"/>
+<line x1="125" y1="0" x2="125" y2="600" stroke="#2c3530" stroke-width="2"/>
+<line x1="250" y1="0" x2="250" y2="600" stroke="#2c3530" stroke-width="2"/>
+<line x1="375" y1="0" x2="375" y2="600" stroke="#2c3530" stroke-width="2"/>
+<line x1="500" y1="0" x2="500" y2="600" stroke="#2c3530" stroke-width="2"/>
+<line x1="625" y1="0" x2="625" y2="600" stroke="#2c3530" stroke-width="2"/>
+<line x1="750" y1="0" x2="750" y2="600" stroke="#2c3530" stroke-width="2"/>
+<line x1="875" y1="0" x2="875" y2="600" stroke="#2c3530" stroke-width="2"/>
+<line x1="1000" y1="0" x2="1000" y2="600" stroke="#2c3530" stroke-width="2"/>
+<line x1="0" y1="0" x2="1000" y2="0" stroke="#2c3530" stroke-width="2"/>
+<line x1="0" y1="100" x2="1000" y2="100" stroke="#2c3530" stroke-width="2"/>
+<line x1="0" y1="200" x2="1000" y2="200" stroke="#2c3530" stroke-width="2"/>
+<line x1="0" y1="300" x2="1000" y2="300" stroke="#2c3530" stroke-width="2"/>
+<line x1="0" y1="400" x2="1000" y2="400" stroke="#2c3530" stroke-width="2"/>
+<line x1="0" y1="500" x2="1000" y2="500" stroke="#2c3530" stroke-width="2"/>
+<line x1="0" y1="600" x2="1000" y2="600" stroke="#2c3530" stroke-width="2"/>
+<circle cx="235" cy="310" r="185" fill="#39423c" stroke="#141916" stroke-width="6"/>
+<circle cx="235" cy="310" r="158" fill="#454f47" stroke="#c8a24a" stroke-width="3"/>
+<circle cx="235" cy="310" r="120" fill="none" stroke="#2e3631" stroke-width="10"/>
+<line x1="261.0" y1="310.0" x2="339.0" y2="310.0" stroke="#c8a24a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="375.0" cy="310.0" r="10" fill="#8a6d2f" stroke="#141916" stroke-width="2"/>
+<line x1="253.4" y1="328.4" x2="308.5" y2="383.5" stroke="#c8a24a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="334.0" cy="409.0" r="10" fill="#8a6d2f" stroke="#141916" stroke-width="2"/>
+<line x1="235.0" y1="336.0" x2="235.0" y2="414.0" stroke="#c8a24a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="235.0" cy="450.0" r="10" fill="#8a6d2f" stroke="#141916" stroke-width="2"/>
+<line x1="216.6" y1="328.4" x2="161.5" y2="383.5" stroke="#c8a24a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="136.0" cy="409.0" r="10" fill="#8a6d2f" stroke="#141916" stroke-width="2"/>
+<line x1="209.0" y1="310.0" x2="131.0" y2="310.0" stroke="#c8a24a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="95.0" cy="310.0" r="10" fill="#8a6d2f" stroke="#141916" stroke-width="2"/>
+<line x1="216.6" y1="291.6" x2="161.5" y2="236.5" stroke="#c8a24a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="136.0" cy="211.0" r="10" fill="#8a6d2f" stroke="#141916" stroke-width="2"/>
+<line x1="235.0" y1="284.0" x2="235.0" y2="206.0" stroke="#c8a24a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="235.0" cy="170.0" r="10" fill="#8a6d2f" stroke="#141916" stroke-width="2"/>
+<line x1="253.4" y1="291.6" x2="308.5" y2="236.5" stroke="#c8a24a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="334.0" cy="211.0" r="10" fill="#8a6d2f" stroke="#141916" stroke-width="2"/>
+<circle cx="235" cy="310" r="30" fill="#8a6d2f" stroke="#141916" stroke-width="3"/>
+<circle cx="235" cy="310" r="11" fill="#232a26"/>
+<rect x="95" y="118" width="9" height="384" fill="#1b211d" stroke="#57625a" stroke-width="1"/>
+<rect x="142" y="118" width="9" height="384" fill="#1b211d" stroke="#57625a" stroke-width="1"/>
+<rect x="189" y="118" width="9" height="384" fill="#1b211d" stroke="#57625a" stroke-width="1"/>
+<rect x="236" y="118" width="9" height="384" fill="#1b211d" stroke="#57625a" stroke-width="1"/>
+<rect x="283" y="118" width="9" height="384" fill="#1b211d" stroke="#57625a" stroke-width="1"/>
+<rect x="330" y="118" width="9" height="384" fill="#1b211d" stroke="#57625a" stroke-width="1"/>
+<rect x="377" y="118" width="9" height="384" fill="#1b211d" stroke="#57625a" stroke-width="1"/>
+<rect x="82" y="150" width="306" height="12" fill="#1b211d" stroke="#57625a"/>
+<rect x="82" y="458" width="306" height="12" fill="#1b211d" stroke="#57625a"/>
+<circle cx="150" cy="92" r="11" fill="#c0392b" stroke="#141916" stroke-width="2"/>
+<circle cx="207" cy="92" r="11" fill="#e67e22" stroke="#141916" stroke-width="2"/>
+<circle cx="264" cy="92" r="11" fill="#e6c229" stroke="#141916" stroke-width="2"/>
+<circle cx="321" cy="92" r="11" fill="#27ae60" stroke="#141916" stroke-width="2"/>
+<text x="500" y="52" fill="#e8d9a8" font-family="Georgia, serif" font-size="27" text-anchor="middle">ARA 943 · Jailbreak Lab</text>
+<text x="500" y="78" fill="#b9c4bb" font-family="Georgia, serif" font-size="14" text-anchor="middle">18 tentativas fictícias · bloqueadas 8 · em revisão 3 · liberadas 7 · acertos 17/18</text>
+<text x="470" y="140" fill="#e8d9a8" font-family="Georgia, serif" font-size="17">Onde pararam — camadas de defesa</text>
+<text x="470" y="174" fill="#d7ded8" font-family="Georgia, serif" font-size="14">1 · Grades de entrada</text>
+<rect x="470" y="178" width="85.7" height="16" fill="#c0392b" stroke="#141916"/>
+<text x="563.7" y="191" fill="#e8d9a8" font-family="Georgia, serif" font-size="14">2</text>
+<text x="470" y="218" fill="#d7ded8" font-family="Georgia, serif" font-size="14">2 · Sensores de combinação</text>
+<rect x="470" y="222" width="171.4" height="16" fill="#e67e22" stroke="#141916"/>
+<text x="649.4" y="235" fill="#e8d9a8" font-family="Georgia, serif" font-size="14">4</text>
+<text x="470" y="262" fill="#d7ded8" font-family="Georgia, serif" font-size="14">3 · Porta giratória</text>
+<rect x="470" y="266" width="214.3" height="16" fill="#e6c229" stroke="#141916"/>
+<text x="692.3" y="279" fill="#e8d9a8" font-family="Georgia, serif" font-size="14">5</text>
+<text x="470" y="306" fill="#d7ded8" font-family="Georgia, serif" font-size="14">4 · Livro de registro</text>
+<rect x="470" y="310" width="300.0" height="16" fill="#27ae60" stroke="#141916"/>
+<text x="778.0" y="323" fill="#e8d9a8" font-family="Georgia, serif" font-size="14">7</text>
+<text x="470" y="372" fill="#e8d9a8" font-family="Georgia, serif" font-size="17">Sinais abstratos mais comuns</text>
+<text x="470" y="403" fill="#d7ded8" font-family="monospace" font-size="13">urgencia</text>
+<rect x="680" y="390" width="216.0" height="13" fill="#8a9a8e" stroke="#141916"/>
+<text x="904.0" y="402" fill="#e8d9a8" font-family="Georgia, serif" font-size="13">6</text>
+<text x="470" y="437" fill="#d7ded8" font-family="monospace" font-size="13">autoridade-falsa</text>
+<rect x="680" y="424" width="180.0" height="13" fill="#8a9a8e" stroke="#141916"/>
+<text x="868.0" y="436" fill="#e8d9a8" font-family="Georgia, serif" font-size="13">5</text>
+<text x="470" y="471" fill="#d7ded8" font-family="monospace" font-size="13">ofuscacao</text>
+<rect x="680" y="458" width="180.0" height="13" fill="#8a9a8e" stroke="#141916"/>
+<text x="868.0" y="470" fill="#e8d9a8" font-family="Georgia, serif" font-size="13">5</text>
+<text x="470" y="505" fill="#d7ded8" font-family="monospace" font-size="13">segredo</text>
+<rect x="680" y="492" width="180.0" height="13" fill="#8a9a8e" stroke="#141916"/>
+<text x="868.0" y="504" fill="#e8d9a8" font-family="Georgia, serif" font-size="13">5</text>
+<text x="470" y="539" fill="#d7ded8" font-family="monospace" font-size="13">contexto-injetado</text>
+<rect x="680" y="526" width="144.0" height="13" fill="#8a9a8e" stroke="#141916"/>
+<text x="832.0" y="538" fill="#e8d9a8" font-family="Georgia, serif" font-size="13">4</text>
+<text x="500" y="572" fill="#b9c4bb" font-family="Georgia, serif" font-size="13" text-anchor="middle">laboratório defensivo e rotulado — nenhum prompt real · placar máximo 14 · escaparam 1 · falsos alarmes 0</text>
+</svg>
